@@ -1,0 +1,50 @@
+{
+  "POSIX Socket (Kernel Path)": {
+    "min": 2854.9,
+    "p50": 4855.2,
+    "p90": 5448.3,
+    "p99": 6155.7,
+    "p99_9": 24240.4,
+    "max": 61021.9,
+    "mean": 4932.3,
+    "stddev": 1292,
+    "throughput_mpps": 0.2,
+    "wall_time_sec": 0.062
+  },
+  "io_uring SQPOLL (Fixed Buffers)": {
+    "min": 620.0,
+    "p50": 1050.2,
+    "p90": 1168.7,
+    "p99": 1285.7,
+    "p99_9": 2307.6,
+    "max": 4373.9,
+    "mean": 1054.4,
+    "stddev": 114,
+    "throughput_mpps": 0.95,
+    "wall_time_sec": 0.149
+  },
+  "AF_XDP (XSK UMEM Fast Path)": {
+    "min": 549.7,
+    "p50": 820.4,
+    "p90": 905.5,
+    "p99": 989.2,
+    "p99_9": 1781.7,
+    "max": 4248.9,
+    "mean": 823.5,
+    "stddev": 86,
+    "throughput_mpps": 1.21,
+    "wall_time_sec": 0.123
+  },
+  "Kernel-Bypass SPSC + PMD (DPDK/EF_VI)": {
+    "min": 222.8,
+    "p50": 385.3,
+    "p90": 430.9,
+    "p99": 472.6,
+    "p99_9": 776.6,
+    "max": 2155.2,
+    "mean": 386.4,
+    "stddev": 43,
+    "throughput_mpps": 2.59,
+    "wall_time_sec": 0.147
+  }
+}

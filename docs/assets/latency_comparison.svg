@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" width="100%" height="100%">
+<style>
+text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+.title { font-size: 16px; font-weight: 700; fill: #1f2937; }
+.subtitle { font-size: 12px; fill: #6b7280; }
+.label { font-size: 12px; font-weight: 600; fill: #374151; }
+.val-text { font-size: 11px; font-weight: 700; fill: #ffffff; }
+.axis-text { font-size: 10px; fill: #9ca3af; }
+.grid { stroke: #e5e7eb; stroke-dasharray: 4,4; }
+</style>
+<rect width="820" height="360" fill="#ffffff" rx="8" stroke="#e5e7eb"/>
+<text x="24" y="32" class="title">I/O Latency Benchmark Comparison: Kernel vs Bypass</text>
+<text x="24" y="48" class="subtitle">Lower is better • Nanoseconds per packet (p50 median vs p99 tail)</text>
+<text x="208" y="82" text-anchor="end" class="label">POSIX Socket</text>
+<rect x="220" y="60" width="370.3612982241274" height="24" fill="#e74c3c" rx="4"/>
+<text x="598.3612982241274" y="77" font-size="11" font-weight="700" fill="#e74c3c">4855 ns (p50)</text>
+<rect x="220" y="88" width="469.5652173913044" height="14" fill="#e74c3c" fill-opacity="0.35" rx="3"/>
+<text x="697.5652173913044" y="100" font-size="10" font-weight="600" fill="#6b7280">6156 ns (p99)</text>
+<text x="208" y="146" text-anchor="end" class="label">io_uring SQPOLL</text>
+<rect x="220" y="124" width="80.11069274076837" height="24" fill="#f39c12" rx="4"/>
+<text x="308.1106927407684" y="141" font-size="11" font-weight="700" fill="#f39c12">1050 ns (p50)</text>
+<rect x="220" y="152" width="98.07495491983042" height="14" fill="#f39c12" fill-opacity="0.35" rx="3"/>
+<text x="326.0749549198304" y="164" font-size="10" font-weight="600" fill="#6b7280">1286 ns (p99)</text>
+<text x="208" y="210" text-anchor="end" class="label">AF_XDP</text>
+<rect x="220" y="188" width="62.58123435967089" height="24" fill="#3498db" rx="4"/>
+<text x="290.5812343596709" y="205" font-size="11" font-weight="700" fill="#3498db">820 ns (p50)</text>
+<rect x="220" y="216" width="75.45752928886695" height="14" fill="#3498db" fill-opacity="0.35" rx="3"/>
+<text x="303.45752928886697" y="228" font-size="10" font-weight="600" fill="#6b7280">989 ns (p99)</text>
+<text x="208" y="274" text-anchor="end" class="label">Kernel-Bypass SPSC + PMD</text>
+<rect x="220" y="252" width="29.3912111150429" height="24" fill="#2ecc71" rx="4"/>
+<text x="257.3912111150429" y="269" font-size="11" font-weight="700" fill="#2ecc71">385 ns (p50)</text>
+<rect x="220" y="280" width="36.05057454702641" height="14" fill="#2ecc71" fill-opacity="0.35" rx="3"/>
+<text x="264.05057454702643" y="292" font-size="10" font-weight="600" fill="#6b7280">473 ns (p99)</text>
+<rect x="560" y="20" width="12" height="12" fill="#1f2937" rx="2"/>
+<text x="578" y="30" font-size="11" fill="#374151">Median (p50)</text>
+<rect x="670" y="20" width="12" height="12" fill="#1f2937" fill-opacity="0.35" rx="2"/>
+<text x="688" y="30" font-size="11" fill="#374151">Tail (p99)</text>
+</svg>
