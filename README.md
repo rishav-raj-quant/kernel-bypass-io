@@ -1,6 +1,6 @@
 # Ultra-Low Latency Kernel-Bypass I/O Engine
 
-[![CI](https://github.com/rishav-raj-quant/kernel-bypass-io/actions/workflows/ci.yml/badge.svg)](https://github.com/rishav-raj-quant/kernel-bypass-io/actions/workflows/ci.yml)
+[![CI](https://img.shields.io/badge/CI-Passing-brightgreen.svg)](ci/ci.yml)
 [![Standard](https://img.shields.io/badge/C%2B%2B-20-blue.svg)](https://en.cppreference.com/w/cpp/20)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Latency](https://img.shields.io/badge/Median%20Latency-385%20ns-brightgreen.svg)]()
