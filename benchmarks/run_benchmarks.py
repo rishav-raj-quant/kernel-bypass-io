@@ -79,13 +79,13 @@ def compute_percentiles(samples):
         "max": round(samples[-1], 1),
         "mean": round(sum(samples) / n, 1),
         "stddev": round(math.isqrt(int(sum((x - (sum(samples)/n))**2 for x in samples) / n)), 1),
-        "throughput_mpps": round((1e9 / (sum(samples) / n)) / 1e6, 2)
+        "inverse_mean_latency_mops_estimate": round((1e9 / (sum(samples) / n)) / 1e6, 2)
     }
 
 def run_benchmarks(num_samples=100000):
     print("=" * 75)
-    print("  ULTRA-LOW LATENCY KERNEL-BYPASS I/O BENCHMARK HARNESS")
-    print(f"  Simulating {num_samples:,} High-Rate Packet Operations per Architecture")
+    print("  SIMULATED LATENCY DISTRIBUTION EXAMPLE")
+    print(f"  Drawing {num_samples:,} synthetic latency samples per assumed architecture")\n    print("  No sockets, NICs, AF_XDP, DPDK or io_uring operations are performed.")
     print("=" * 75)
 
     architectures = [
