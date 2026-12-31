@@ -20,7 +20,7 @@ void print_banner() {
     std::cout << "  [+] Architecture: Lock-Free SPSC Ring Buffer + PMD + AF_XDP + io_uring\n";
     std::cout << "  [+] Alignment   : 64-byte cacheline isolated (zero false-sharing)\n";
     std::cout << "  [+] Memory Order: Acquire-Release fences (minimal core pipeline stalls)\n";
-    std::cout << "  [+] Target      : High-Frequency Trading (HFT) & Nanosecond Packet Processing\n";
+    std::cout << "  [+] Target      : packet parsing and queue experiments\n";
     std::cout << "==================================================================\n\n";
 }
 
@@ -43,9 +43,9 @@ int main() {
     std::cout << "\n[Step 2] Initializing Lock-Free SPSC Packet Ring (Capacity: " << RING_CAPACITY << ")...\n";
     SPSCRingBuffer<PacketDescriptor, RING_CAPACITY> rx_ring;
 
-    // 3. Simulate Ingress Packets with Nanosecond Hardware Timestamps
+    // 3. Simulate Ingress Packets with Synthetic timestamps
     constexpr size_t TEST_PACKETS = 500000;
-    std::cout << "\n[Step 3] Simulating " << TEST_PACKETS << " High-Rate HFT ITCH 5.0 Market Data Packets...\n";
+    std::cout << "\n[Step 3] Simulating " << TEST_PACKETS << " synthetic ITCH-like packet frames...\n";
 
     // Prepare a mock raw buffer simulating NIC DMA frame
     alignas(64) uint8_t mock_dma_frame[STANDARD_PACKET_BUFFER_SIZE];
